@@ -1,0 +1,11 @@
+{
+  "selected_tradeoff": 0.9,
+  "pct_taxa_growing": 100.0,
+  "n_growing": 12,
+  "n_taxa": 12,
+  "representative_sample": "P03.raw_1",
+  "diet": "EU average (vmh_eu_average_agora)",
+  "min_abundance_threshold": 0.001,
+  "growth_threshold": 1e-06,
+  "selection_criterion": "Highest tradeoff with >=90.0% taxa growing"
+}

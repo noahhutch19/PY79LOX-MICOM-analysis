@@ -1,0 +1,28 @@
+======================================================================
+AGORA2 Coverage Summary
+======================================================================
+Genus table: 77 samples x 197 genera
+AGORA2 models: 504
+
+--- Name mapping (GG2/GTDB → AGORA2/NCBI) ---
+  Matched:   91 genera
+  Unmatched: 106 genera
+
+--- Per-sample coverage (after mapping, ≥0.1% threshold) ---
+  Mean abundance covered: 96.0%
+  Min  abundance covered: 87.6%
+
+--- Top genera missing from AGORA2 ---
+  Dysosmobacter                            1.06%
+  Lawsonibacter                            0.71%
+  Enterenecus                              0.63%
+  UMGS1994                                 0.19%
+  CAG-269                                  0.19%
+  Pelethenecus                             0.19%
+  UBA946                                   0.17%
+  Coprocola                                0.13%
+  Merdimmobilis                            0.12%
+  UBA6985                                  0.12%
+  Faecousia                                0.11%
+
+CHECKPOINT: Review before proceeding to tradeoff optimisation.

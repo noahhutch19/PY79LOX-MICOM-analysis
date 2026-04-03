@@ -1,0 +1,18 @@
+name: lox-micom
+channels:
+  - conda-forge
+  - bioconda
+  - defaults
+dependencies:
+  - python=3.10
+  - pip
+  - numpy
+  - pandas
+  - scipy
+  - matplotlib
+  - seaborn
+  - statsmodels
+  - pip:
+      - micom>=0.37.0
+      - cobra>=0.29.0
+      - gurobipy>=11.0
